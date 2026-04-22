@@ -1,0 +1,33 @@
+# Environment
+.env
+.env.*
+!.env.example
+frontend/.env.local
+frontend/.env*.local
+!frontend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Runtime data
+downloads/
+storage/
+temp/
+*.log
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+.kiro/
